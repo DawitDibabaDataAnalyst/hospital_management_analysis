@@ -1,0 +1,301 @@
+staff_id,name,role,department,specialty,hire_date,salary,overtime_hours
+1,Staff_1,Support,Surgery,Oncology,2018-12-25,194008.07,17.0
+2,Staff_2,Support,ICU,Emergency Medicine,2020-04-24,63677.42,16.4
+3,Staff_3,Doctor,Maternity,,2018-08-19,158143.09,6.8
+4,Staff_4,Administrative,Surgery,,2021-01-05,195646.17,18.4
+5,Staff_5,Administrative,ICU,,2019-06-28,123857.37,3.9
+6,Staff_6,Technician,Emergency,Neurology,2018-02-03,114856.6,15.7
+7,Staff_7,Administrative,General Medicine,,2019-11-16,141285.59,16.2
+8,Staff_8,Technician,ICU,Emergency Medicine,2018-06-30,133639.11,11.1
+9,Staff_9,Nurse,ICU,Pediatrics,2020-12-13,188157.93,19.0
+10,Staff_10,Administrative,General Medicine,Orthopedics,2020-11-26,73698.57,16.0
+11,Staff_11,Support,Emergency,,2020-03-14,217501.41,6.9
+12,Staff_12,Administrative,Pediatrics,Neurology,2018-05-06,202850.62,16.0
+13,Staff_13,Technician,Pediatrics,Oncology,2022-02-17,134979.4,1.6
+14,Staff_14,Technician,ICU,,2020-03-18,42605.53,11.8
+15,Staff_15,Support,Pediatrics,,2021-12-24,200238.73,5.3
+16,Staff_16,Doctor,General Medicine,Neurology,2019-01-01,113674.1,8.2
+17,Staff_17,Support,General Medicine,Orthopedics,2018-12-26,134235.72,4.7
+18,Staff_18,Nurse,Surgery,Neurology,2022-01-04,240671.44,15.7
+19,Staff_19,Technician,ICU,Orthopedics,2021-07-09,89939.25,10.6
+20,Staff_20,Support,General Medicine,,2020-10-19,162502.46,9.3
+21,Staff_21,Doctor,General Medicine,Emergency Medicine,2021-06-26,228925.19,14.9
+22,Staff_22,Support,ICU,Emergency Medicine,2022-11-09,159254.59,0.2
+23,Staff_23,Support,Surgery,,2019-12-12,96164.12,15.7
+24,Staff_24,Technician,General Medicine,Emergency Medicine,2021-01-16,75908.77,13.8
+25,Staff_25,Support,General Medicine,Pediatrics,2019-01-28,138755.43,13.5
+26,Staff_26,Administrative,General Medicine,Surgery,2020-10-16,248597.52,5.2
+27,Staff_27,Doctor,Pediatrics,Orthopedics,2018-07-04,218367.28,11.0
+28,Staff_28,Technician,ICU,Pediatrics,2018-06-26,182429.2,17.5
+29,Staff_29,Support,ICU,Neurology,2018-07-21,98206.91,4.1
+30,Staff_30,Support,Surgery,Cardiology,2020-12-18,213811.55,15.0
+31,Staff_31,Support,Maternity,,2022-09-24,164572.12,8.9
+32,Staff_32,Nurse,Pediatrics,Emergency Medicine,2018-04-03,218361.79,6.5
+33,Staff_33,Support,General Medicine,Pediatrics,2021-08-26,76739.01,15.2
+34,Staff_34,Administrative,Maternity,Emergency Medicine,2018-09-05,162490.67,0.3
+35,Staff_35,Doctor,Pediatrics,Emergency Medicine,2018-11-13,166426.62,16.2
+36,Staff_36,Doctor,Emergency,,2020-02-21,236115.34,12.1
+37,Staff_37,Technician,Pediatrics,,2021-05-07,210637.6,6.8
+38,Staff_38,Technician,Surgery,,2018-12-04,211632.18,4.5
+39,Staff_39,Support,Surgery,,2018-09-05,70669.56,7.3
+40,Staff_40,Doctor,ICU,Neurology,2018-12-21,239849.95,8.0
+41,Staff_41,Nurse,Emergency,Emergency Medicine,2021-05-08,103654.67,2.7
+42,Staff_42,Administrative,Surgery,Oncology,2021-02-04,233972.7,15.5
+43,Staff_43,Nurse,Maternity,,2021-08-07,55874.82,3.0
+44,Staff_44,Nurse,Maternity,Emergency Medicine,2020-06-28,54344.63,12.8
+45,Staff_45,Technician,ICU,Surgery,2019-03-26,153794.45,3.0
+46,Staff_46,Technician,Pediatrics,Surgery,2019-11-04,223062.88,10.5
+47,Staff_47,Doctor,General Medicine,,2022-09-22,235124.89,18.6
+48,Staff_48,Doctor,Emergency,,2022-06-20,135821.52,5.4
+49,Staff_49,Doctor,ICU,Emergency Medicine,2019-04-28,81972.64,9.6
+50,Staff_50,Technician,Pediatrics,,2020-12-20,95828.46,5.8
+51,Staff_51,Nurse,ICU,Oncology,2018-08-03,228093.66,15.0
+52,Staff_52,Administrative,General Medicine,Oncology,2018-09-25,162160.85,4.9
+53,Staff_53,Support,Emergency,Oncology,2022-12-04,66265.49,10.5
+54,Staff_54,Nurse,Surgery,Surgery,2021-01-08,230590.66,13.2
+55,Staff_55,Nurse,General Medicine,,2022-05-09,149353.62,14.5
+56,Staff_56,Technician,Maternity,,2018-06-01,167838.53,4.5
+57,Staff_57,Administrative,Emergency,Oncology,2021-01-13,222098.55,8.0
+58,Staff_58,Technician,Emergency,,2022-05-09,244043.62,11.9
+59,Staff_59,Administrative,Emergency,Neurology,2020-12-16,159160.7,3.6
+60,Staff_60,Administrative,Surgery,Surgery,2021-05-29,163158.61,13.1
+61,Staff_61,Technician,Maternity,Orthopedics,2018-03-01,64078.32,16.2
+62,Staff_62,Administrative,Emergency,,2020-09-04,62907.98,11.6
+63,Staff_63,Doctor,General Medicine,Oncology,2022-12-30,159277.2,14.0
+64,Staff_64,Doctor,Maternity,Emergency Medicine,2022-01-16,241110.5,3.5
+65,Staff_65,Support,Maternity,Pediatrics,2019-08-17,210657.09,0.5
+66,Staff_66,Support,General Medicine,,2019-02-28,163339.83,0.1
+67,Staff_67,Support,ICU,,2020-03-28,205835.48,18.0
+68,Staff_68,Support,Pediatrics,,2018-01-13,62722.89,5.0
+69,Staff_69,Technician,Pediatrics,Neurology,2018-11-17,198271.86,1.4
+70,Staff_70,Doctor,Pediatrics,Pediatrics,2018-01-08,131651.19,4.0
+71,Staff_71,Doctor,Maternity,Surgery,2021-11-14,196196.46,2.8
+72,Staff_72,Administrative,Emergency,,2022-02-14,155668.59,11.1
+73,Staff_73,Administrative,Emergency,Pediatrics,2021-03-31,111741.74,11.5
+74,Staff_74,Support,Emergency,Pediatrics,2018-02-13,219426.95,18.9
+75,Staff_75,Support,Maternity,,2020-05-18,59376.29,14.7
+76,Staff_76,Technician,Emergency,,2022-06-10,209958.08,15.1
+77,Staff_77,Administrative,Surgery,,2019-10-26,93857.08,16.9
+78,Staff_78,Administrative,Pediatrics,Orthopedics,2019-08-15,140421.53,14.6
+79,Staff_79,Doctor,Pediatrics,Emergency Medicine,2019-08-11,40725.63,14.3
+80,Staff_80,Administrative,Pediatrics,,2020-02-12,65330.42,17.7
+81,Staff_81,Nurse,Surgery,,2018-02-17,133053.7,5.5
+82,Staff_82,Support,Emergency,Surgery,2022-02-14,123829.55,9.5
+83,Staff_83,Support,Pediatrics,Surgery,2019-11-03,181616.03,10.7
+84,Staff_84,Technician,Surgery,,2019-06-09,192943.62,8.6
+85,Staff_85,Technician,General Medicine,Neurology,2019-03-29,175720.33,1.7
+86,Staff_86,Technician,Maternity,Emergency Medicine,2018-05-15,180399.89,16.8
+87,Staff_87,Nurse,Emergency,,2018-06-17,145936.75,16.9
+88,Staff_88,Administrative,Pediatrics,,2022-02-12,41960.98,17.3
+89,Staff_89,Doctor,ICU,,2019-11-25,181458.84,3.1
+90,Staff_90,Technician,Pediatrics,,2020-12-19,80123.95,0.1
+91,Staff_91,Doctor,Surgery,,2022-07-30,172329.22,1.8
+92,Staff_92,Support,General Medicine,Cardiology,2019-01-05,41152.58,14.8
+93,Staff_93,Nurse,ICU,Neurology,2020-10-05,51441.22,19.3
+94,Staff_94,Doctor,Surgery,,2020-03-23,137567.29,6.8
+95,Staff_95,Doctor,Pediatrics,,2018-10-03,202755.01,17.4
+96,Staff_96,Nurse,ICU,Pediatrics,2021-04-22,113381.95,17.7
+97,Staff_97,Administrative,Surgery,Oncology,2018-10-21,167949.35,12.2
+98,Staff_98,Administrative,ICU,Emergency Medicine,2021-07-04,206246.88,7.9
+99,Staff_99,Doctor,Pediatrics,Oncology,2021-06-01,181543.84,6.0
+100,Staff_100,Technician,Emergency,Oncology,2019-05-01,123608.38,4.1
+101,Staff_101,Support,Pediatrics,Neurology,2020-07-25,105480.74,2.9
+102,Staff_102,Doctor,Pediatrics,Neurology,2020-01-27,217066.24,15.1
+103,Staff_103,Administrative,Pediatrics,Surgery,2021-05-09,151584.64,6.4
+104,Staff_104,Administrative,Pediatrics,Cardiology,2021-10-30,231625.47,5.9
+105,Staff_105,Doctor,Surgery,Orthopedics,2020-06-02,75843.56,2.2
+106,Staff_106,Doctor,Maternity,Orthopedics,2021-12-18,115944.56,16.5
+107,Staff_107,Administrative,Pediatrics,,2020-10-23,83263.66,13.8
+108,Staff_108,Technician,Surgery,Emergency Medicine,2018-12-10,142533.15,17.9
+109,Staff_109,Technician,Maternity,Emergency Medicine,2020-04-08,246698.27,15.6
+110,Staff_110,Support,ICU,Neurology,2020-11-02,245211.54,7.6
+111,Staff_111,Administrative,Surgery,,2020-09-02,239973.3,6.1
+112,Staff_112,Administrative,Maternity,Pediatrics,2019-09-07,175486.66,14.8
+113,Staff_113,Technician,Maternity,Pediatrics,2021-08-03,110268.32,1.6
+114,Staff_114,Technician,Emergency,Pediatrics,2019-07-10,199063.64,1.6
+115,Staff_115,Support,General Medicine,Emergency Medicine,2018-08-30,241080.35,17.4
+116,Staff_116,Doctor,Pediatrics,,2022-08-10,243721.89,16.7
+117,Staff_117,Support,Surgery,Orthopedics,2022-12-22,186447.04,11.8
+118,Staff_118,Doctor,Emergency,Neurology,2018-03-24,171825.78,2.1
+119,Staff_119,Nurse,Emergency,,2020-03-28,239549.64,11.6
+120,Staff_120,Technician,ICU,,2020-03-14,213668.58,15.3
+121,Staff_121,Doctor,Pediatrics,Pediatrics,2022-11-18,167511.81,8.9
+122,Staff_122,Administrative,Maternity,Pediatrics,2022-11-26,111481.68,9.0
+123,Staff_123,Nurse,Emergency,,2018-08-28,50958.93,19.2
+124,Staff_124,Nurse,Emergency,,2019-04-19,61573.84,18.6
+125,Staff_125,Administrative,Maternity,Neurology,2021-10-18,108742.37,16.4
+126,Staff_126,Administrative,Surgery,Pediatrics,2022-07-26,168142.47,0.4
+127,Staff_127,Doctor,ICU,,2019-03-15,245846.01,0.6
+128,Staff_128,Support,Surgery,,2020-01-05,48895.37,19.4
+129,Staff_129,Administrative,Maternity,,2018-05-10,56958.97,5.3
+130,Staff_130,Administrative,Maternity,,2019-07-03,54009.22,19.3
+131,Staff_131,Technician,Pediatrics,Emergency Medicine,2018-06-26,40475.79,14.6
+132,Staff_132,Support,Maternity,,2020-08-19,58800.24,4.6
+133,Staff_133,Nurse,Pediatrics,,2021-06-20,151436.89,13.2
+134,Staff_134,Nurse,General Medicine,Orthopedics,2019-02-09,101404.8,14.8
+135,Staff_135,Administrative,Maternity,Pediatrics,2020-07-07,143365.93,7.6
+136,Staff_136,Support,Pediatrics,Neurology,2022-02-28,226472.74,13.0
+137,Staff_137,Nurse,Emergency,,2018-10-04,237405.39,14.9
+138,Staff_138,Technician,Emergency,Emergency Medicine,2018-11-19,116575.05,16.4
+139,Staff_139,Nurse,ICU,Orthopedics,2018-02-05,121599.34,13.5
+140,Staff_140,Nurse,Emergency,Orthopedics,2021-07-20,180763.52,16.6
+141,Staff_141,Doctor,Maternity,Pediatrics,2022-08-31,214371.99,9.5
+142,Staff_142,Administrative,Surgery,Surgery,2021-08-12,244675.5,4.3
+143,Staff_143,Administrative,Maternity,Oncology,2018-07-26,166498.67,18.7
+144,Staff_144,Nurse,Pediatrics,Cardiology,2018-11-19,227806.06,13.2
+145,Staff_145,Administrative,General Medicine,,2020-07-20,65853.94,2.7
+146,Staff_146,Doctor,ICU,Cardiology,2021-03-14,114361.85,16.3
+147,Staff_147,Support,Surgery,,2020-09-07,196388.18,3.7
+148,Staff_148,Administrative,Surgery,Cardiology,2022-01-09,170235.92,11.2
+149,Staff_149,Nurse,Pediatrics,,2021-01-06,208470.87,10.4
+150,Staff_150,Nurse,Emergency,Surgery,2022-10-02,217875.09,2.2
+151,Staff_151,Nurse,General Medicine,,2019-03-24,136018.95,13.1
+152,Staff_152,Doctor,ICU,Pediatrics,2022-12-29,112138.03,5.8
+153,Staff_153,Support,Maternity,,2021-05-07,48833.2,10.9
+154,Staff_154,Doctor,Emergency,Cardiology,2021-11-05,141681.09,2.3
+155,Staff_155,Nurse,Surgery,,2020-12-18,44635.13,5.2
+156,Staff_156,Support,Emergency,Emergency Medicine,2020-10-03,177652.88,5.7
+157,Staff_157,Support,General Medicine,,2021-11-11,238729.92,13.4
+158,Staff_158,Nurse,ICU,Oncology,2018-12-22,166060.74,3.8
+159,Staff_159,Support,Maternity,,2021-03-26,203921.03,19.8
+160,Staff_160,Doctor,Surgery,Neurology,2020-01-20,210674.69,14.9
+161,Staff_161,Doctor,General Medicine,,2022-04-21,230766.54,18.2
+162,Staff_162,Technician,ICU,Neurology,2021-09-01,238598.66,10.4
+163,Staff_163,Technician,ICU,Cardiology,2021-03-09,89776.88,7.1
+164,Staff_164,Technician,General Medicine,,2020-10-12,129691.24,1.2
+165,Staff_165,Administrative,Maternity,,2020-06-04,236301.0,5.5
+166,Staff_166,Technician,Maternity,Emergency Medicine,2020-06-26,82406.79,12.2
+167,Staff_167,Support,Emergency,Oncology,2021-04-16,97244.56,17.8
+168,Staff_168,Technician,General Medicine,,2022-09-03,71680.28,15.2
+169,Staff_169,Doctor,Maternity,,2021-11-08,191817.23,8.7
+170,Staff_170,Administrative,Pediatrics,Neurology,2019-09-15,210684.2,18.9
+171,Staff_171,Administrative,ICU,Orthopedics,2020-03-24,186587.89,12.6
+172,Staff_172,Technician,Surgery,,2022-01-22,46393.31,19.9
+173,Staff_173,Technician,Pediatrics,Emergency Medicine,2019-10-13,236992.88,5.1
+174,Staff_174,Technician,Emergency,Surgery,2021-05-21,150735.16,19.6
+175,Staff_175,Support,Surgery,,2022-04-21,165170.8,18.3
+176,Staff_176,Nurse,Maternity,Oncology,2019-02-24,152805.01,6.7
+177,Staff_177,Doctor,ICU,Surgery,2021-12-22,228509.63,3.9
+178,Staff_178,Nurse,Emergency,,2022-09-13,137115.41,8.1
+179,Staff_179,Nurse,ICU,Emergency Medicine,2019-03-27,109946.8,8.6
+180,Staff_180,Technician,ICU,Oncology,2021-07-12,166296.92,9.0
+181,Staff_181,Support,ICU,,2022-11-10,46475.62,2.9
+182,Staff_182,Support,Pediatrics,Cardiology,2022-05-20,68101.76,10.8
+183,Staff_183,Administrative,Emergency,,2022-12-18,183103.48,15.9
+184,Staff_184,Technician,ICU,,2021-03-12,159318.07,15.1
+185,Staff_185,Doctor,Emergency,Oncology,2021-11-18,161471.55,18.7
+186,Staff_186,Doctor,Emergency,Neurology,2020-02-01,128620.28,1.1
+187,Staff_187,Doctor,ICU,Orthopedics,2019-06-24,165888.95,7.0
+188,Staff_188,Support,Emergency,,2019-05-24,137154.35,3.1
+189,Staff_189,Nurse,Pediatrics,Emergency Medicine,2022-06-19,115449.25,13.8
+190,Staff_190,Nurse,General Medicine,,2022-06-07,62565.67,5.7
+191,Staff_191,Doctor,Surgery,Orthopedics,2020-03-10,55451.72,17.6
+192,Staff_192,Support,Surgery,,2018-10-05,77678.1,4.9
+193,Staff_193,Nurse,General Medicine,Emergency Medicine,2021-06-24,149939.61,14.8
+194,Staff_194,Technician,Emergency,Surgery,2021-04-12,153503.64,14.5
+195,Staff_195,Technician,Surgery,Neurology,2022-10-28,101113.95,14.0
+196,Staff_196,Nurse,General Medicine,,2020-05-16,98014.22,11.7
+197,Staff_197,Support,Surgery,,2020-10-06,208978.45,6.0
+198,Staff_198,Support,Maternity,,2020-12-30,132971.26,0.7
+199,Staff_199,Technician,Maternity,Orthopedics,2019-10-24,183870.21,3.7
+200,Staff_200,Administrative,Maternity,,2019-08-31,92504.1,18.7
+201,Staff_201,Administrative,Emergency,Emergency Medicine,2020-08-14,91737.36,10.9
+202,Staff_202,Doctor,General Medicine,Oncology,2020-01-12,133507.84,0.9
+203,Staff_203,Doctor,Pediatrics,Cardiology,2021-10-09,198526.03,17.9
+204,Staff_204,Nurse,Maternity,,2022-09-06,176943.94,18.8
+205,Staff_205,Technician,Maternity,,2020-10-06,246550.86,19.5
+206,Staff_206,Nurse,General Medicine,Oncology,2020-04-04,174176.0,12.5
+207,Staff_207,Administrative,Surgery,Oncology,2021-07-20,184360.86,18.8
+208,Staff_208,Support,Emergency,,2022-01-24,110084.02,19.4
+209,Staff_209,Nurse,Surgery,Emergency Medicine,2021-12-03,234924.45,5.7
+210,Staff_210,Administrative,General Medicine,Orthopedics,2021-08-02,190970.27,17.2
+211,Staff_211,Support,Pediatrics,Pediatrics,2021-05-04,181028.35,13.7
+212,Staff_212,Nurse,Surgery,,2019-11-13,173739.67,18.3
+213,Staff_213,Doctor,ICU,Cardiology,2022-03-27,160872.39,11.0
+214,Staff_214,Doctor,Maternity,Cardiology,2021-08-15,106013.27,6.8
+215,Staff_215,Support,Emergency,Oncology,2020-05-06,119590.43,3.7
+216,Staff_216,Technician,General Medicine,Oncology,2020-07-11,56247.55,17.7
+217,Staff_217,Support,Maternity,,2021-04-25,58468.58,1.3
+218,Staff_218,Doctor,Pediatrics,Pediatrics,2022-12-29,183495.69,7.2
+219,Staff_219,Doctor,Maternity,Cardiology,2019-05-01,182057.99,8.0
+220,Staff_220,Nurse,ICU,Orthopedics,2020-05-27,96263.26,8.9
+221,Staff_221,Support,Pediatrics,Emergency Medicine,2018-03-11,108777.99,14.8
+222,Staff_222,Administrative,Emergency,,2019-10-20,82767.27,8.4
+223,Staff_223,Doctor,Pediatrics,,2022-09-03,177622.61,11.2
+224,Staff_224,Administrative,Maternity,,2019-10-11,173198.73,6.0
+225,Staff_225,Administrative,ICU,,2022-10-18,140226.78,6.3
+226,Staff_226,Nurse,General Medicine,Neurology,2021-07-31,175146.55,12.6
+227,Staff_227,Support,Emergency,,2022-04-23,166878.58,11.3
+228,Staff_228,Doctor,Pediatrics,,2019-05-05,48822.97,16.5
+229,Staff_229,Support,General Medicine,Cardiology,2022-12-31,238196.63,15.8
+230,Staff_230,Support,General Medicine,Oncology,2021-11-10,179224.45,7.8
+231,Staff_231,Support,ICU,Cardiology,2022-12-03,151321.11,2.1
+232,Staff_232,Technician,Surgery,Oncology,2019-10-27,181284.1,3.2
+233,Staff_233,Support,General Medicine,Orthopedics,2020-02-06,65335.01,4.0
+234,Staff_234,Administrative,General Medicine,Emergency Medicine,2019-02-24,176737.15,10.3
+235,Staff_235,Doctor,Pediatrics,Neurology,2021-09-18,47051.8,15.3
+236,Staff_236,Administrative,ICU,Oncology,2018-06-23,124769.66,4.3
+237,Staff_237,Doctor,Pediatrics,,2019-12-25,228146.77,9.8
+238,Staff_238,Doctor,ICU,Neurology,2020-04-12,197596.11,13.0
+239,Staff_239,Support,General Medicine,,2022-01-31,137293.02,12.4
+240,Staff_240,Technician,Maternity,,2019-02-02,96243.67,12.5
+241,Staff_241,Administrative,Pediatrics,,2019-11-17,79652.11,0.0
+242,Staff_242,Support,Emergency,Cardiology,2021-07-30,136342.24,10.3
+243,Staff_243,Technician,Emergency,,2018-10-03,100705.09,9.6
+244,Staff_244,Support,Pediatrics,Pediatrics,2022-08-08,88051.32,12.6
+245,Staff_245,Doctor,Emergency,Emergency Medicine,2019-06-28,117857.35,2.6
+246,Staff_246,Technician,Surgery,,2019-05-04,112676.21,17.1
+247,Staff_247,Nurse,ICU,Orthopedics,2020-06-12,246565.44,0.6
+248,Staff_248,Nurse,General Medicine,,2020-06-03,195872.25,4.4
+249,Staff_249,Technician,Emergency,,2018-02-06,60338.3,13.0
+250,Staff_250,Support,Maternity,Emergency Medicine,2019-12-17,218558.73,2.1
+251,Staff_251,Support,Pediatrics,,2020-10-03,104146.93,8.5
+252,Staff_252,Doctor,Pediatrics,Neurology,2018-10-11,54487.6,10.6
+253,Staff_253,Doctor,ICU,,2020-07-03,98059.88,18.3
+254,Staff_254,Nurse,Surgery,,2020-01-10,98018.51,4.5
+255,Staff_255,Doctor,Emergency,,2020-02-20,224555.26,14.9
+256,Staff_256,Nurse,General Medicine,,2018-02-18,93850.66,13.1
+257,Staff_257,Nurse,Emergency,,2019-09-26,212292.3,8.2
+258,Staff_258,Nurse,Surgery,,2020-11-09,206428.04,9.5
+259,Staff_259,Administrative,ICU,Cardiology,2018-12-18,226855.25,1.1
+260,Staff_260,Technician,Maternity,Oncology,2020-12-01,218405.7,7.1
+261,Staff_261,Doctor,Maternity,Orthopedics,2021-01-12,201026.46,8.9
+262,Staff_262,Doctor,ICU,Orthopedics,2020-02-14,213159.52,16.4
+263,Staff_263,Support,Maternity,,2020-07-13,224575.06,4.8
+264,Staff_264,Support,Pediatrics,Orthopedics,2020-03-31,216307.96,17.2
+265,Staff_265,Administrative,Surgery,Pediatrics,2022-03-25,168673.1,5.0
+266,Staff_266,Administrative,Maternity,Emergency Medicine,2020-11-04,232309.47,18.2
+267,Staff_267,Support,Surgery,Surgery,2022-08-24,68958.5,3.8
+268,Staff_268,Administrative,General Medicine,,2020-03-04,189891.41,1.7
+269,Staff_269,Doctor,Pediatrics,Cardiology,2018-07-18,190302.33,17.4
+270,Staff_270,Nurse,General Medicine,Cardiology,2018-04-05,245036.41,12.0
+271,Staff_271,Technician,Surgery,Oncology,2019-09-29,71579.08,12.7
+272,Staff_272,Support,Emergency,Cardiology,2018-10-29,141030.48,11.8
+273,Staff_273,Administrative,General Medicine,Orthopedics,2018-05-27,196027.69,17.1
+274,Staff_274,Support,General Medicine,,2020-11-27,58813.45,4.1
+275,Staff_275,Nurse,Emergency,Emergency Medicine,2019-01-03,92944.18,14.8
+276,Staff_276,Doctor,General Medicine,Emergency Medicine,2018-01-24,86137.31,17.3
+277,Staff_277,Technician,ICU,Pediatrics,2022-02-20,141679.61,18.1
+278,Staff_278,Technician,General Medicine,,2019-10-04,244391.35,11.5
+279,Staff_279,Technician,Pediatrics,Oncology,2022-09-03,91225.51,8.6
+280,Staff_280,Technician,Emergency,Cardiology,2021-06-14,245868.81,14.2
+281,Staff_281,Doctor,ICU,,2020-07-29,65715.56,3.6
+282,Staff_282,Nurse,Emergency,Emergency Medicine,2022-10-27,124949.11,0.1
+283,Staff_283,Support,General Medicine,Orthopedics,2018-04-14,228416.61,7.2
+284,Staff_284,Technician,Pediatrics,,2022-02-25,72427.74,14.7
+285,Staff_285,Doctor,Emergency,,2018-12-25,194416.78,3.7
+286,Staff_286,Nurse,Emergency,,2020-10-04,220912.09,2.0
+287,Staff_287,Nurse,ICU,Pediatrics,2020-03-10,197574.7,2.7
+288,Staff_288,Technician,ICU,,2019-09-08,113970.11,10.1
+289,Staff_289,Doctor,ICU,,2021-10-15,134097.25,13.3
+290,Staff_290,Administrative,Maternity,Emergency Medicine,2018-03-13,71920.24,3.1
+291,Staff_291,Support,General Medicine,Neurology,2022-09-22,238620.58,17.9
+292,Staff_292,Administrative,ICU,,2021-08-27,69916.89,17.9
+293,Staff_293,Administrative,Emergency,Oncology,2019-02-02,109374.04,14.8
+294,Staff_294,Nurse,General Medicine,Emergency Medicine,2020-07-16,144656.03,13.1
+295,Staff_295,Support,Emergency,Pediatrics,2020-01-31,244749.82,18.4
+296,Staff_296,Nurse,Maternity,,2020-01-23,56886.63,1.1
+297,Staff_297,Technician,Pediatrics,,2018-02-02,249046.65,13.7
+298,Staff_298,Administrative,Emergency,Orthopedics,2018-05-05,214238.97,11.6
+299,Staff_299,Administrative,Surgery,,2019-11-23,243262.48,10.4
+300,Staff_300,Support,Surgery,Oncology,2021-08-09,119974.35,17.9
